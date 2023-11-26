@@ -14,5 +14,10 @@ Task-3: Installing Angular.
 
 ![Angular install](https://github.com/kowshickraj21/7376221CS206/assets/134122443/c05ce1f8-f569-4c85-9552-c53dce95ae50)
 
+Task-4: Creating a Website using Angular.
+
+![Angular First Project](https://github.com/kowshickraj21/7376221CS206/assets/134122443/92c344aa-4801-4e77-8655-d518e2c8ed91)
+
+
 
 
