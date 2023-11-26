@@ -10,3 +10,9 @@ Task-2: Runnin Hello World in Node JS.
 
 ![Hello World](https://github.com/kowshickraj21/7376221CS206/assets/134122443/dee41f60-76c8-4ea1-9a28-ac73d459b042)
 
+Task-3: Installing Angular.
+
+![Angular install](https://github.com/kowshickraj21/7376221CS206/assets/134122443/c05ce1f8-f569-4c85-9552-c53dce95ae50)
+
+
+
