@@ -2,26 +2,29 @@ Welcome to the 7376221CS206 wiki!
 
 
 Task-1:
-Download and Install Node and NPM(Node Package Manager).
+Download and Install Node and NPM(Node Package Manager):
 
 ![node npm](https://github.com/kowshickraj21/7376221CS206/assets/134122443/87611fc5-887d-4431-8526-b9d089aa6f17)
 
-Task-2: Runnin Hello World in Node JS.
+Task-2: Runnin Hello World in Node JS:
 
 ![Hello World](https://github.com/kowshickraj21/7376221CS206/assets/134122443/dee41f60-76c8-4ea1-9a28-ac73d459b042)
 
-Task-3: Installing Angular.
+Task-3: Installing Angular:
 
 ![Angular install](https://github.com/kowshickraj21/7376221CS206/assets/134122443/c05ce1f8-f569-4c85-9552-c53dce95ae50)
 
-Task-4: Creating a Website using Angular.
+Task-4: Creating a Website using Angular:
 
 ![Angular First Project](https://github.com/kowshickraj21/7376221CS206/assets/134122443/92c344aa-4801-4e77-8655-d518e2c8ed91)
 
-Task-5: Run a server with Express JS.
+Task-5: Run a server with Express JS:
 
 ![express js](https://github.com/kowshickraj21/7376221CS206/assets/134122443/8adb3a58-6994-4069-a6d2-5890529e21f7)
 
+Task-6: Create a Database and and info in MongoDB:
+
+![MongoDB first database](https://github.com/kowshickraj21/7376221CS206/assets/134122443/755d23d8-9296-45e3-af2d-4f3b1513e259)
 
 
 
