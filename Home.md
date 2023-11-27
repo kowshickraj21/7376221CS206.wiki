@@ -44,6 +44,10 @@ POST:
 
 ![POST Working](https://github.com/kowshickraj21/7376221CS206/assets/134122443/59d70ce1-26c4-42cd-bdd3-f1da8c612c98)
 
+Database Storing the Value:
+
+![Database Stored](https://github.com/kowshickraj21/7376221CS206/assets/134122443/38e63c4b-e1ca-47a2-ae2d-15b5667f8139)
+
 
 
 
