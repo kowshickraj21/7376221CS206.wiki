@@ -26,6 +26,9 @@ Task-6: Create a Database and add info in MongoDB:
 
 ![MongoDB first database](https://github.com/kowshickraj21/7376221CS206/assets/134122443/755d23d8-9296-45e3-af2d-4f3b1513e259)
 
+![Database Data](https://github.com/kowshickraj21/7376221CS206/assets/134122443/40b82b17-304f-4330-badc-b7bb57c661fd)
+
+
 
 
 
