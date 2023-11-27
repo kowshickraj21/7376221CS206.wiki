@@ -36,6 +36,15 @@ Task-8: Create and Run a Server:
 
 ![server running](https://github.com/kowshickraj21/7376221CS206/assets/134122443/6dfe3506-b434-4dac-9c86-e38c15f3c88b)
 
+Task-9: Try to get and POST in the database from the server:
+
+![Testing Backend](https://github.com/kowshickraj21/7376221CS206/assets/134122443/5898f8e0-6db6-4bdd-b7f5-29d63e9660b5)
+
+POST:
+
+![POST Working](https://github.com/kowshickraj21/7376221CS206/assets/134122443/59d70ce1-26c4-42cd-bdd3-f1da8c612c98)
+
+
 
 
 
