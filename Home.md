@@ -28,6 +28,12 @@ Task-6: Create a Database and add info in MongoDB:
 
 ![Database Data](https://github.com/kowshickraj21/7376221CS206/assets/134122443/40b82b17-304f-4330-badc-b7bb57c661fd)
 
+Task-7: Creating an Fullstack App:
+
+ 
+![App initiation](https://github.com/kowshickraj21/7376221CS206/assets/134122443/d3624697-4cff-4f99-8fdf-027d7be13aa8)
+
+
 
 
 
