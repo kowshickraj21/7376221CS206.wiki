@@ -30,9 +30,11 @@ Task-6: Create a Database and add info in MongoDB:
 
 Task-7: Creating an Fullstack App:
 
- 
 ![App initiation](https://github.com/kowshickraj21/7376221CS206/assets/134122443/d3624697-4cff-4f99-8fdf-027d7be13aa8)
 
+Task-8: Create and Run a Server:
+
+![server running](https://github.com/kowshickraj21/7376221CS206/assets/134122443/6dfe3506-b434-4dac-9c86-e38c15f3c88b)
 
 
 
