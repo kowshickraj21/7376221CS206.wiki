@@ -22,7 +22,7 @@ Task-5: Run a server with Express JS:
 
 ![express js](https://github.com/kowshickraj21/7376221CS206/assets/134122443/8adb3a58-6994-4069-a6d2-5890529e21f7)
 
-Task-6: Create a Database and and info in MongoDB:
+Task-6: Create a Database and add info in MongoDB:
 
 ![MongoDB first database](https://github.com/kowshickraj21/7376221CS206/assets/134122443/755d23d8-9296-45e3-af2d-4f3b1513e259)
 
